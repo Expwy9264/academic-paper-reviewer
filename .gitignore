@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+profile.json
+*.local.json
+.env
+submission/
+records/
+.review-work/
